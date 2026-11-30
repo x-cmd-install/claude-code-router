@@ -38,22 +38,22 @@ Total: **1,105,599** lines of code across **601** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 38,404 · **Forks**: 3,247 · **Open issues**: 1,428 · **Contributors**: 76
+- **Stars**: 38,423 · **Forks**: 3,247 · **Open issues**: 1,428 · **Contributors**: 76
 
 ## Totals (cumulative)
 
-- **Releases**: 30 · **Merged PRs**: 137 · **Open PRs**: 229 · **Closed issues**: 493 · **Open issues**: 935 · **Commits**: 1046
+- **Releases**: 30 · **Merged PRs**: 137 · **Open PRs**: 230 · **Closed issues**: 493 · **Open issues**: 935 · **Commits**: 1046
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-30 | 3 | 10 | 22 | 5 | 12 | 16 |
-| last60d | 2026-09-30 | 5 | 29 | 38 | 38 | 13 | 44 |
-| 90d | 2026-08-31 | 7 | 46 | 52 | 75 | 33 | 97 |
-| last180d | 2026-06-02 | 30 | 105 | 93 | 133 | 143 | 511 |
-| 360d | 2025-12-04 | 30 | 105 | 197 | 165 | 341 | 559 |
-| last720d | 2024-12-09 | 30 | 137 | 229 | 493 | 935 | 1046 |
+| 30d | 2026-10-31 | 3 | 10 | 23 | 5 | 12 | 16 |
+| last60d | 2026-10-01 | 5 | 28 | 39 | 37 | 13 | 44 |
+| 90d | 2026-09-01 | 7 | 46 | 52 | 74 | 31 | 97 |
+| last180d | 2026-06-03 | 30 | 105 | 94 | 133 | 143 | 511 |
+| 360d | 2025-12-05 | 30 | 105 | 198 | 164 | 338 | 559 |
+| last720d | 2024-12-10 | 30 | 137 | 230 | 493 | 935 | 1046 |
 
 ## Release assets
 
@@ -74,15 +74,6 @@ Total: **1,105,599** lines of code across **601** files in the top 5 languages.
 | [latest-mac.yml](https://github.com/musistudio/claude-code-router/releases/download/v3.1.6/latest-mac.yml) | 930 B | `other` |
 | [latest.yml](https://github.com/musistudio/claude-code-router/releases/download/v3.1.6/latest.yml) | 353 B | `other` |
 
-## Distribution status
-
-Reported by **6** distros on [repology.org](https://repology.org/project/claude-code-router). **2** are ✅ on the latest upstream release, **4** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Homebrew | `3.1.6` | ✅ latest |
-| Nix unstable | `2.0.0` | ⚠️ outdated |
-
 ## Improve this data
 
 Install metadata for claude-code-router lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `claude-code-router` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -92,4 +83,4 @@ Install metadata for claude-code-router lives in the [x-cmd/install](https://git
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261129.yml` · 2026-11-29T09:11:00Z._
+_Snapshot: `data/card/261130.yml` · 2026-11-30T11:12:23Z._
