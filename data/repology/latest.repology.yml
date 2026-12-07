@@ -46,6 +46,17 @@
     - prc.zhao@outlook.com
   licenses:
     - MIT
+- repo: nix_stable_26_11
+  srcname: claude-code-router
+  visiblename: claude-code-router
+  version: 2.0.0
+  origversion: null
+  status: outdated
+  summary: Tool to route Claude Code requests to different models and customize any request
+  maintainers:
+    - prc.zhao@outlook.com
+  licenses:
+    - MIT
 - repo: nix_unstable
   srcname: claude-code-router
   visiblename: claude-code-router
