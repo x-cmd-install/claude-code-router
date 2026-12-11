@@ -38,7 +38,7 @@ Total: **1,105,599** lines of code across **601** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 38,558 · **Forks**: 3,259 · **Open issues**: 1,434 · **Contributors**: 76
+- **Stars**: 38,569 · **Forks**: 3,258 · **Open issues**: 1,434 · **Contributors**: 76
 
 ## Totals (cumulative)
 
@@ -48,12 +48,12 @@ Total: **1,105,599** lines of code across **601** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-10 | 3 | 9 | 21 | 2 | 15 | 13 |
-| last60d | 2026-10-11 | 3 | 22 | 34 | 20 | 18 | 32 |
-| 90d | 2026-09-11 | 6 | 37 | 43 | 59 | 30 | 67 |
-| last180d | 2026-06-13 | 30 | 105 | 88 | 133 | 139 | 511 |
-| 360d | 2025-12-15 | 30 | 105 | 191 | 161 | 334 | 559 |
-| last720d | 2024-12-20 | 30 | 137 | 227 | 494 | 940 | 1046 |
+| 30d | 2026-11-11 | 3 | 9 | 21 | 0 | 15 | 13 |
+| last60d | 2026-10-12 | 3 | 22 | 34 | 20 | 18 | 32 |
+| 90d | 2026-09-12 | 6 | 36 | 42 | 58 | 28 | 67 |
+| last180d | 2026-06-14 | 30 | 105 | 87 | 133 | 139 | 511 |
+| 360d | 2025-12-16 | 30 | 105 | 191 | 161 | 330 | 559 |
+| last720d | 2024-12-21 | 30 | 137 | 227 | 494 | 940 | 1046 |
 
 ## Release assets
 
@@ -83,4 +83,4 @@ Install metadata for claude-code-router lives in the [x-cmd/install](https://git
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261210.yml` · 2026-12-10T16:16:30Z._
+_Snapshot: `data/card/261211.yml` · 2026-12-11T16:20:42Z._
