@@ -68,3 +68,15 @@
     - prc.zhao@outlook.com
   licenses:
     - MIT
+- repo: vaur
+  srcname: claude-code-router
+  binname: claude-code-router
+  visiblename: claude-code-router
+  version: 2.0.0
+  origversion: 2.0.0-1
+  status: outdated
+  summary: This is a tool for routing Claude Code requests to different models, and you can customize any request.
+  maintainers:
+    - minaladeck@aur
+  licenses:
+    - LicenseRef-claude-code-router
